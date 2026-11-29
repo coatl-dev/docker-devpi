@@ -18,7 +18,7 @@ build==1.6.1
     # via
     #   check-manifest
     #   devpi-client
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   httpcore
     #   httpx
@@ -27,7 +27,7 @@ cffi==2.1.1
     # via argon2-cffi-bindings
 chameleon==4.6.1
     # via pyramid-chameleon
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 check-manifest==0.51
     # via devpi-client
@@ -58,7 +58,7 @@ h11==0.16.0
     # via httpcore
 httpcore==1.0.9
     # via httpx
-httpx==0.28.1
+httpx==0.29.0
     # via devpi-server
 hupper==1.12.1
     # via pyramid
@@ -79,15 +79,15 @@ legacy-cgi==2.6.4
     # via
     #   devpi-server
     #   webob
-nh3==0.3.7
+nh3==0.3.8
     # via readme-renderer
-packaging==26.3
+packaging==26.4
     # via
     #   build
     #   packaging-legacy
 packaging-legacy==23.0.post0
     # via devpi-common
-passlib==1.7.4
+passlib==1.9.5
     # via devpi-server
 pastedeploy==3.1.0
     # via plaster-pastedeploy
@@ -99,7 +99,7 @@ plaster==1.1.2
     #   pyramid
 plaster-pastedeploy==1.0.1
     # via pyramid
-platformdirs==4.14.5
+platformdirs==4.14.9
     # via
     #   devpi-client
     #   devpi-server
@@ -142,8 +142,7 @@ setuptools==81.0.0
     #   check-manifest
     #   devpi-server
     #   pyramid
-    #   zope-deprecation
-soupsieve==4.1.1
+soupsieve==4.1.3
     # via beautifulsoup4
 strictyaml==1.7.3
     # via devpi-server
@@ -163,7 +162,7 @@ webob==1.8.11
     # via pyramid
 whoosh==2.7.4
     # via devpi-web
-zope-deprecation==6.0
+zope-deprecation==6.1
     # via pyramid
 zope-interface==8.7
     # via pyramid
