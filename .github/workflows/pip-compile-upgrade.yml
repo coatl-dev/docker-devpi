@@ -7,7 +7,7 @@ on:
 
 jobs:
   pip-compile-upgrade:
-    uses: coatl-dev/workflows/.github/workflows/uv-pip-compile-upgrade.yml@c162b4f86c1f53e67214af8cf85fca77d41492d5 # v7.1.7
+    uses: coatl-dev/workflows/.github/workflows/uv-pip-compile-upgrade.yml@a7445d77acd63b68d93cde893bb3221d57305f07 # v7.1.8
     with:
       path: requirements
     secrets:
