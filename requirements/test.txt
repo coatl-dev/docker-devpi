@@ -10,7 +10,7 @@ charset-normalizer==3.5.3
     # via requests
 cryptography==51.0.1
     # via secretstorage
-docutils==0.23.1
+docutils==0.23.2
     # via readme-renderer
 id==1.6.1
     # via twine
@@ -28,7 +28,7 @@ jeepney==0.9.0
     #   secretstorage
 keyring==25.7.0
     # via twine
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
     # via rich
 mdurl==0.1.2
     # via markdown-it-py
@@ -44,7 +44,7 @@ packaging==26.4
     #   twine
 pycparser==3.12
     # via cffi
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   readme-renderer
     #   rich

@@ -44,13 +44,13 @@ devpi-common==4.2.0
     #   devpi-client
     #   devpi-server
     #   devpi-web
-devpi-server==6.21.0
+devpi-server==6.22.0
     # via
     #   -r devpi.in
     #   devpi-web
-devpi-web==5.2.0
+devpi-web==5.3.0
     # via -r devpi.in
-docutils==0.23.1
+docutils==0.23.2
     # via
     #   devpi-web
     #   readme-renderer
@@ -99,7 +99,7 @@ plaster==1.1.2
     #   pyramid
 plaster-pastedeploy==1.0.1
     # via pyramid
-platformdirs==4.15.1
+platformdirs==4.16.0
     # via
     #   devpi-client
     #   devpi-server
@@ -111,7 +111,7 @@ py==1.11.0
     # via devpi-server
 pycparser==3.12
     # via cffi
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   devpi-web
     #   readme-renderer
@@ -140,9 +140,9 @@ ruamel-yaml==0.19.1
 setuptools==81.0.0
     # via
     #   check-manifest
-    #   devpi-server
+    #   devpi-web
     #   pyramid
-soupsieve==4.1.5
+soupsieve==4.1.6
     # via beautifulsoup4
 strictyaml==1.7.3
     # via devpi-server
