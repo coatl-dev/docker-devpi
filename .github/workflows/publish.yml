@@ -39,7 +39,7 @@ jobs:
 
   build:
     needs: tagger
-    uses: coatl-dev/workflows/.github/workflows/docker-build-push-multi-registry.yml@a7445d77acd63b68d93cde893bb3221d57305f07 # v7.1.8
+    uses: coatl-dev/workflows/.github/workflows/docker-build-push-multi-registry.yml@fb09a4b9a0f071c947822b90fb94a6f1e39a66c3 # v7.1.9
     with:
       dockerhub-repo: coatldev/devpi
       dockerhub-username: ${{ vars.DOCKERHUB_USERNAME }}
